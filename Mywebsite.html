@@ -1,0 +1,146 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adinath S | Portfolio</title>
+    <style>
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: grid;
+            place-items: center;
+            background: linear-gradient(135deg, #e2eaff, #f2e8ff 55%, #ffe5dd);
+            font: 17px/1.6 Arial, sans-serif;
+            color: #433f59;
+        }
+
+        main {
+            width: min(90%, 820px);
+            margin: 36px auto;
+            background: white;
+            border-radius: 24px;
+            overflow: hidden;
+            box-shadow: 0 20px 60px #40247a21;
+        }
+
+        header {
+            position: relative;
+            padding: 45px 6%;
+            background: linear-gradient(115deg, #251950, #5942af 62%, #b584ef);
+            color: white;
+        }
+
+        header svg {
+            position: absolute;
+            right: 0;
+            bottom: 0;
+            width: 50%;
+        }
+
+        header div {
+            position: relative;
+            max-width: 56%;
+        }
+
+        header strong {
+            color: #ffcc97;
+            font-size: 13px;
+            letter-spacing: 3px;
+        }
+
+        h1 {
+            font-size: clamp(40px, 7vw, 68px);
+            line-height: 1.1;
+            letter-spacing: -2px;
+            margin: 12px 0;
+        }
+
+        p { margin: 0; }
+
+        section {
+            margin: 0 6%;
+            padding: 24px 0;
+            border-bottom: 1px solid #ebe7f5;
+        }
+
+        h2 {
+            margin: 0 0 6px;
+            color: #37236b;
+            font-size: 23px;
+        }
+
+        .status {
+            float: right;
+            padding: 4px 12px;
+            border-radius: 20px;
+            background: #d9f8ea;
+            color: #146448;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        a {
+            color: #6040c4;
+            text-underline-offset: 4px;
+        }
+
+        a:hover { color: #9b3677; }
+
+        @media (max-width: 600px) {
+            main { margin: 20px auto; }
+            header { padding: 28px 6% 90px; }
+            header div { max-width: 100%; }
+            header svg { width: min(65%, 220px); }
+            header p { max-width: 70%; }
+            .status { float: none; display: inline-block; margin-top: 10px; }
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <header>
+            <!-- Decorative sunset and hills -->
+            <svg viewBox="0 0 410 260" aria-hidden="true">
+                <circle cx="266" cy="140" r="94" fill="#ffb28a" opacity=".16"/>
+                <circle cx="266" cy="140" r="74" fill="#ffb28a" opacity=".25"/>
+                <circle cx="266" cy="140" r="57" fill="#ffce92"/>
+                <g fill="#fff4da">
+                    <path d="M155 44q1 11 11 12-10 1-11 12-1-11-11-12 10-1 11-12"/>
+                    <path d="M367 73q1 8 8 9-7 1-8 9-1-8-8-9 7-1 8-9"/>
+                    <circle cx="212" cy="33" r="2"/>
+                    <circle cx="107" cy="110" r="2"/>
+                    <circle cx="325" cy="22" r="2"/>
+                </g>
+                <path fill="#aa83ed" d="M42 260Q172 94 259 173Q340 94 410 121V260Z"/>
+                <path fill="#7152c6" d="M0 260Q134 126 246 202Q325 167 410 140V260Z"/>
+                <path fill="#483290" d="M35 260Q124 164 239 220Q347 169 410 202V260Z"/>
+                <path fill="#2b205f" d="M108 260Q232 213 297 221Q365 220 410 175V260Z"/>
+            </svg>
+            <div>
+                <strong>MY PORTFOLIO</strong>
+                <h1>Adinath S</h1>
+                <p>B.Tech Student in AI &amp; Data Science</p>
+            </div>
+        </header>
+
+        <section>
+            <h2>About Me</h2>
+            <p>Hi, I'm Adinath! I'm pursuing a B.Tech in Artificial Intelligence and
+                Data Science. I'm curious about how computers learn from data, and
+                I enjoy turning what I learn into simple apps people can use.</p>
+        </section>
+
+        <section>
+            <h2>My Project</h2>
+            <p><strong>Kunjarivu</strong> &mdash; An app for kids.
+                <span class="status">Completed</span></p>
+        </section>
+
+        <section>
+            <h2>Get in Touch</h2>
+            <a href="mailto:adinaths439@gmail.com">adinaths439@gmail.com</a>
+        </section>
+    </main>
+</body>
+</html>
